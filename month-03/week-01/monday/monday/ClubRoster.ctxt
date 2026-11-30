@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=ClubRoster
+comment0.text=\n\ Write\ a\ description\ of\ class\ ClubRoster\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=ClubRoster()
+comment2.params=name
+comment2.target=void\ addMember(java.lang.String)
+comment3.params=name
+comment3.target=boolean\ removeMember(java.lang.String)
+comment4.params=
+comment4.target=int\ getMemberCount()
+numComments=5

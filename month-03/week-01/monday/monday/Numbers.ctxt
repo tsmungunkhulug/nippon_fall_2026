@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Numbers
+comment0.text=\n\ Write\ a\ description\ of\ class\ numbers\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=Numbers()
+comment2.params=number
+comment2.target=void\ addNumbers(int)
+comment3.params=
+comment3.target=java.util.ArrayList\ getList()
+comment4.params=
+comment4.target=int\ getMemberCount()
+comment5.params=index
+comment5.target=void\ deleteMember(int)
+numComments=6

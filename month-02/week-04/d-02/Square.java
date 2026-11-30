@@ -132,3 +132,88 @@ public class Square {
         }
     }
 }
+
+public class Book
+{
+    private String title;
+    private boolean borrowed;
+    
+    public Book(String bookTitle){
+        title = bookTitle;
+        borrowed = false;
+    }
+    
+    public String getTitle(){
+        return title;
+    }
+    
+    public boolean isBorrowed(){
+        return borrowed;
+    }
+    
+    public void setBorrowed(boolean borrowed){
+        borrowed = true;
+    }
+}
+
+public class LibrarySlot
+{
+    private Book book;
+    private String borrowerName;
+    
+    public LibrarySlot(Book targetBook){
+        book = targetBook;
+        borrowerName = "";
+    }
+    
+    public String getBorrowerName(){
+        return borrowerName;
+    }
+    
+    public boolean lendTo(String readerName){
+        if(book != null && !book.isBorrowed() && readerName != null){
+            book.setBorrowed(true);
+            borrowerName = readerName;
+            return true;
+        }
+        else{
+            return false;
+        }
+    }
+    
+    public void returnBook(){
+        book.setBorrowed(false);
+        borrowerName = "";
+    }
+}
+
+public class LibrarySlotTest
+{
+     @Test
+     public void testLendBookSuccess() {
+     Book b = new Book("Clean Code");
+     LibrarySlot slot = new LibrarySlot(b);
+     assertTrue(slot.lendTo("Bataa"));
+     assertTrue(b.isBorrowed());
+     assertEquals("Bataa", slot.getBorrowerName());
+     }
+     @Test
+     public void testCannotLendAlreadyBorrowedBook() {
+     // TODO: Bataa авсан байхад Sarnai авах гэхэд false буцааж,
+     Book b = new Book("Clean Code");
+     LibrarySlot slot = new LibrarySlot(b);
+     slot.lendTo("Bataa");
+     slot.lendTo("Sarnai");
+     assertEquals(false, b.isBorrowed());
+     assertEquals("Bataa", slot.getBorrowerName());
+     }
+     @Test
+     public void testReturnBookAllowsNextBorrower() {
+     // TODO: returnBook() дуудсаны дараа Sarnai номыг авч чадаж байгааг
+     Book b = new Book("Clean Code");
+     LibrarySlot slot = new LibrarySlot(b);
+     slot.returnBook();
+     slot.lendTo("Sarnai");
+     assertEquals("Sarnai", slot.getBorrowerName());
+     }
+}
