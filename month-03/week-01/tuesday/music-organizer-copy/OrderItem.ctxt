@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=OrderItem
+comment0.text=\n\ Write\ a\ description\ of\ class\ OrderItem\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=name1\ category1\ price1
+comment1.target=OrderItem(java.lang.String,\ java.lang.String,\ double)
+comment2.params=
+comment2.target=java.lang.String\ getCategory()
+comment3.params=
+comment3.target=double\ getPrice()
+numComments=4

@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=WaitingLine
+comment0.text=\n\ Write\ a\ description\ of\ class\ WaitingLine\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=maxCapacity
+comment1.target=WaitingLine(int)
+comment2.params=name
+comment2.target=boolean\ join(java.lang.String)
+comment3.params=
+comment3.target=java.lang.String\ serveNext()
+comment4.params=
+comment4.target=int\ getWaitingCount()
+numComments=5

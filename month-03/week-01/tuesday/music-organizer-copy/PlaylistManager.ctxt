@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=PlaylistManager
+comment0.text=\n\ Write\ a\ description\ of\ class\ h\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=PlaylistManager()
+comment2.params=s
+comment2.target=void\ addTrack(Song)
+comment3.params=artist
+comment3.target=java.util.ArrayList\ getSongsByArtist(java.lang.String)
+comment4.params=minSeconds
+comment4.target=int\ removeShortSongs(int)
+numComments=5

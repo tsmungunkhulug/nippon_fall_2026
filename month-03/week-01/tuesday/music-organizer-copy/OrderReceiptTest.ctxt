@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=OrderReceiptTest
+comment0.text=\n\ The\ test\ class\ OrderReceiptTest.\n\n\ @author\ \ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=void\ testAddItem()
+comment2.params=
+comment2.target=void\ testCategoryTotal()
+comment3.params=
+comment3.target=void\ testCategoryNotFound()
+comment4.params=
+comment4.target=void\ testStringEquals()
+numComments=5

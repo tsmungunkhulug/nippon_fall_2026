@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=BookMarkList
+comment0.text=\n\ Write\ a\ description\ of\ class\ BookMarkList\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=BookMarkList()
+comment2.params=url
+comment2.target=void\ addUrl(java.lang.String)
+comment3.params=index
+comment3.target=java.lang.String\ getUrl(int)
+comment4.params=
+comment4.target=int\ getCount()
+numComments=5
