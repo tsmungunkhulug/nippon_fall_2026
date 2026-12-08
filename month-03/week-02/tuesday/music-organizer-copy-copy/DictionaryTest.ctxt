@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=DictionaryTest
+comment0.text=\n\ The\ test\ class\ DictionaryTest.\n\n\ @author\ \ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=void\ countsEachWord()
+comment2.params=
+comment2.target=void\ totalsAndDistinct()
+numComments=3

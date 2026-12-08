@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=PhoneBook
+comment0.text=\n\ Write\ a\ description\ of\ class\ PhoneBook\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=PhoneBook()
+comment2.params=name\ phoneNumber
+comment2.target=void\ saveContact(java.lang.String,\ java.lang.String)
+comment3.params=name
+comment3.target=java.lang.String\ lookUpNumber(java.lang.String)
+comment4.params=
+comment4.target=int\ getTotalContacts()
+numComments=5
