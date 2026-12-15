@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=MultiDice
+comment1.params=sides
+comment1.target=MultiDice(int)
+comment2.params=
+comment2.target=int\ roll()
+comment3.params=times
+comment3.target=int\ rollSum(int)
+comment4.params=
+comment4.target=int\ getSides()
+numComments=5

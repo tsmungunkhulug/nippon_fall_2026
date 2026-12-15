@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=LootBox
+comment1.params=
+comment1.target=LootBox()
+comment2.params=
+comment2.target=java.lang.String\ openBox()
+comment3.params=
+comment3.target=int\ getLegendaryCount()
+comment4.params=
+comment4.target=int\ getTotalOpens()
+numComments=5

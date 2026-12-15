@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=DiceRollLoggerTest
+comment0.text=\n\ The\ test\ class\ DiceRollLoggerTest.\n\n\ @author\ \ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=void\ testDiceRollLoggerCreatesVisibleCsv()
+numComments=2

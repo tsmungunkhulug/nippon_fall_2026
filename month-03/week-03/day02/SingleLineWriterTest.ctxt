@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=SingleLineWriterTest
+comment0.text=\n\ The\ test\ class\ SingleLineWriterTest.\n\n\ @author\ \ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=void\ testSingleLineWriter()
+comment2.params=
+comment2.target=void\ testSingleFile()
+comment3.params=
+comment3.target=void\ tearDown()
+comment3.text=\n\ Tears\ down\ the\ test\ fixture.\n\n\ Called\ after\ every\ test\ case\ method.\n
+numComments=4
